@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-do-list App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>My To-Dos</h1>
+
+    <div class="stats-bar">
+      <div class="stat-item">Remaining: <span id="rem-count">0</span></div>
+      <div class="stat-item">Done: <span id="done-count">0</span></div>
+    </div>
+    <div class="input-group">
+      <input type="text" id="todo-input" placeholder="What needs to be done?">
+      <button id="add-btn">Add</button>
+      <button id="refresh-btn" title="Refresh List">🔄</button>
+    </div>
+    <ul id="todo-list"></ul>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+/* 1. The Background: Using a soft gradient to look premium */
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 100px;
+}
+
+/* 2. The Main Container: Making it look like a clean white card */
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1 {
+  color: #2d3436;
+  margin-bottom: 1.5rem;
+}
+
+/* 3. The Input Area: Making it feel smooth to type in */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1; /* This makes the input take up all the space it can */
+  padding: 12px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+#todo-input:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+#add-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+#add-btn:hover {
+  background: #5a67d8;
+  transform: translateY(-2px); /* Slight lift-up effect */
+}
+
+/* 4. The List: Making items look like separate cards */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s;
+}
+
+li:hover {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* 5. Special Styling for Completed Tasks */
+span {
+  flex: 1;
+  text-align: left;
+  font-size: 16px;
+  color: #2d3436;
+}
+
+/* Red Delete Button with a trash-can feel */
+li button {
+  background: #ff7675;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+li button:hover {
+  background: #d63031;
+}
+
+.stats-bar {
+    display: flex;
+    justify-content: space-around;
+    background: #f1f2f6;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.stat-item span {
+    color: #667eea; /* Matches your theme */
+    font-size: 1.1rem;
+}
+
+#refresh-btn {
+    background: #f1f2f6;
+    border: 2px solid #eee;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease, background 0.2s;
+}
+
+#refresh-btn:hover {
+    background: #e1e2e6;
+    transform: rotate(180deg); /* This makes it spin when you hover! */
+}
